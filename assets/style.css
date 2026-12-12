@@ -57,8 +57,7 @@ ul.steps li:has(input:checked) { color: var(--muted); text-decoration: line-thro
 .quiz button:hover:not(:disabled) { border-color: var(--accent); }
 .quiz button.right { border-color: var(--good); background: #eaf4ec; }
 .quiz button.wrong { border-color: var(--bad); background: #f8eaea; }
-.quiz .why { display: none; font-size: .92rem; margin: .4rem 0 0; padding-left: .8rem; border-left: 2px solid var(--rule); }
-.quiz.answered .why { display: block; }
+.quiz .why { font-size: .92rem; margin: .4rem 0 0; padding-left: .8rem; border-left: 2px solid var(--rule); }
 .quiz-score { font-style: italic; color: var(--muted); }
 
 textarea.recall { width: 100%; min-height: 6rem; font: inherit; padding: .6rem; border: 1px solid var(--rule); background: #fff; }
