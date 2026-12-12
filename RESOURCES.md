@@ -21,6 +21,10 @@
   Latest patch notes summary (7.58, Nov 10, 2026). Use for: what is current.
 - [Icy Veins: Evercold release date](https://www.icy-veins.com/ffxiv/news/final-fantasy-xiv-evercold-release-date-announced/)
   Evercold (8.0) launches Feb 23, 2027; early access Feb 19.
+- [Consolegameswiki: Scions of the Seventh Dawn](https://ffxiv.consolegameswiki.com/wiki/Scions_of_the_Seventh_Dawn)
+  Its History section is the best written walk-through of the story by expansion. Use for: story recap, one section at a time (later sections spoil).
+- Consolegameswiki character and lore pages ([Louisoix](https://ffxiv.consolegameswiki.com/wiki/Louisoix_Leveilleur), [Dalamud](https://ffxiv.consolegameswiki.com/wiki/Dalamud), [Primal](https://ffxiv.consolegameswiki.com/wiki/Primal), [Gaius](https://ffxiv.consolegameswiki.com/wiki/Gaius_van_Baelsar))
+  Lore quoted from in-game text and the Encyclopaedia Eorzea. Use for: checking story claims. The raw text is reachable through the wiki's MediaWiki API.
 
 ## Wisdom (Communities)
 - [The Balance Discord](https://discord.gg/thebalanceffxiv)
