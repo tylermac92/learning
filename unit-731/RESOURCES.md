@@ -19,3 +19,11 @@
 ## Community (wisdom)
 
 - [r/AskHistorians](https://www.reddit.com/r/AskHistorians/): strict sourcing rules, answers by historians. Search before asking; Unit 731 has come up often.
+
+## Added for lesson 2
+
+- [Kishor Johnson, "A Scientific Method to the Madness of Unit 731's Human Experimentation and Biological Warfare Program"](https://www.schulich.uwo.ca/historymedicine/docs/Johnson_2021_JHMAS_Unit-731_Human-Experimentation.pdf), *Journal of the History of Medicine and Allied Sciences* 77:1 (2022), pp. 24–47, doi:10.1093/jhmas/jrab044. Peer-reviewed reading of the Khabarovsk testimony; argues the experiments were methodical science.
+- Nicholas D. Kristof, "Unmasking Horror: Japan Confronting Gruesome War Atrocity", *New York Times*, 17 March 1995. Interviews with former members. nytimes.com blocks fetching; [excerpts](https://danwin.com/2010/03/unmasking-horror-japan-confronting-gruesome-war-atrocity-from-the-archives-of-the-new-york-times/).
+- Till Bärnighausen, "Data Generated in Japan's Biowarfare Experiments…", in Nie Jing-Bao et al. (eds), *Japan's Wartime Medical Atrocities* (Routledge, 2010). On Yoshimura and the use of the data. Not yet read.
+- Tsuchiya Takashi, chapter in *The Oxford Textbook of Clinical Research Ethics* (2008). On postwar careers. Not yet read.
+- [Wikipedia, "Yoshimura Hisato"](https://en.wikipedia.org/wiki/Yoshimura_Hisato). Orientation.

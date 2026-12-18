@@ -79,3 +79,8 @@ textarea.recall { width: 100%; min-height: 6rem; font: inherit; padding: .6rem; 
 dl.figures { display: grid; grid-template-columns: 7rem 1fr; gap: .5rem 1rem; margin: 1rem 0; }
 dl.figures dt { font-size: 1.6rem; text-align: right; font-variant-numeric: tabular-nums; line-height: 1.2; }
 dl.figures dd { margin: 0; font-size: .95rem; }
+/* Bar list: <div class="bars"><div><span>Label</span><b style="--w:40%"></b><span class="num">123</span></div>...</div> */
+.bars { margin: 1rem 0; font-size: .92rem; }
+.bars > div { display: grid; grid-template-columns: 9rem minmax(0,1fr) 3rem; align-items: center; gap: .6rem; padding: .12rem 0; }
+.bars b { display: block; height: .8rem; width: var(--w); background: var(--accent); }
+.bars .num { text-align: right; font-variant-numeric: tabular-nums; }

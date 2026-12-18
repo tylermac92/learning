@@ -8,3 +8,6 @@
 - osaka-cu.ac.jp (Tsuchiya Takashi's papers) returned 503 on 2026-12-18; try again later.
 - Unknown yet: what prompted the interest, what they already know.
 - Lessons live in one private artifact (slug 072d1d24-a3db-4b8c-aa75-e4e8adaaf1f3, https://claude.ai/artifact/1tQ1gwUiiuf91AsyQ16kMx). After each new lesson, add it to index.html and republish with publish_files.
+- Lesson 1 quiz: 6/6 (same session, so fluency, not yet storage). Lesson 2 quizzes lesson 1 again; keep interleaving earlier lessons into each quiz.
+- Lesson 2 claims resting only on Wikipedia (sources not seen): Okawa's pregnant-woman vivisection, Yoshimura's "20 children and a three-day-old infant" paper, the 1940 mustard-gas test, the syphilis/pregnancy testimony (Gold). Marked "as reported" or "citing Gold" in the lesson. Check Gold / Harris if they come up.
+- Johnson PDF from uwo.ca needs pdftotext locally; WebFetch can't read it.
