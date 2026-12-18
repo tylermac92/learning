@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1 · One home for everything</title>
+<meta name="claude:search" content="Lesson on building a sorted storage and crafting hub in Core Keeper: two rows of painted, signed chests with crafting stations in range. Includes a tile layout diagram, an in-game build checklist and a six-question quiz with instant feedback.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="../index.html">Core Keeper base course</a> › Lesson 1</nav>
+<h1>One home for everything</h1>
+<p class="subtitle">Turn scattered chests into one sorted storage hub, with every crafting station in reach of it. About one play session.</p>
+
+<p class="goal"><strong>Your win today:</strong> you stand in one spot, see where any item lives without opening a chest, and craft at any station with an empty inventory.</p>
+
+<h2>Why storage first</h2>
+<p>Every later step in this course (ore lines, farms, cooking) ends by dropping items into a chest. If storage is a mess, automation just makes the mess faster. So we fix the place everything goes before we build the things that fill it.</p>
+
+<h2>The three facts the build depends on</h2>
+<ol>
+  <li><strong>A basic chest holds 18 slots, and each slot stacks up to 9,999 items.</strong><sup class="cite"><a href="https://corekeeper.atma.gg/en/Chest">[wiki]</a></sup> So one chest per category is usually enough; space is not your problem, sorting is.</li>
+  <li><strong>Crafting stations pull materials from chests within 10 spaces.</strong><sup class="cite"><a href="https://corekeeper.atma.gg/en/Chest">[wiki]</a></sup> Players report the reach is shorter on diagonals, about 7 tiles.<sup class="cite"><a href="https://steamcommunity.com/app/1621690/discussions/0/603019110458110717">[Steam]</a></sup> Our rule: <em>no station more than 7 tiles from a chest, in any direction.</em></li>
+  <li><strong>An open chest has two buttons on the right: sort, and send all matching items from your inventory into it.</strong><sup class="cite"><a href="https://corekeeper.atma.gg/en/Chest">[wiki]</a></sup> We'll call the second one the <em>deposit-matching</em> button. It only moves items the chest already holds, which is why we <em>seed</em> each chest first.</li>
+</ol>
+<p>Chests can be painted at the Painter's Table, and Signs are made at the Carpenter's Table.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Chest">[wiki]</a></sup><sup class="cite"><a href="https://corekeeper.atma.gg/en/Sign">[wiki]</a></sup> Colour tells you the category from across the room; the sign confirms it up close.</p>
+
+<h2>The layout</h2>
+<pre class="tiles" data-caption="Schematic: station footprints are drawn as one tile; real ones may be larger, so leave space. Two rows of 8 chests, a walkway between them, stations in a ring. Each column is one category.">
+................
+.W..W..FF..W..W.
+................
+....CCCCCCCC....
+........P.......
+....CCCCCCCC....
+................
+.W..W..KK..W..W.
+................
+</pre>
+
+<h3>The eight columns</h3>
+<p>One category per column, top chest first, bottom chest for overflow. Pick any paint colour per column and keep it for the rest of the course.</p>
+<table>
+<tr><th>#</th><th>Category</th><th>What goes in</th></tr>
+<tr><td>1</td><td>Ores &amp; bars</td><td>every ore and bar, all tiers</td></tr>
+<tr><td>2</td><td>Building</td><td>wood, stone, dirt, blocks, floors, walls</td></tr>
+<tr><td>3</td><td>Plants</td><td>seeds, fibre, flowers, crops before cooking</td></tr>
+<tr><td>4</td><td>Raw food</td><td>fish, meat, cooking ingredients</td></tr>
+<tr><td>5</td><td>Ready to eat</td><td>cooked food, potions</td></tr>
+<tr><td>6</td><td>Drops</td><td>monster parts, boss materials, gemstones</td></tr>
+<tr><td>7</td><td>Gear</td><td>spare weapons, armour, tools, accessories</td></tr>
+<tr><td>8</td><td>Unsorted</td><td>anything you can't place yet; empty it weekly</td></tr>
+</table>
+
+<h2>Build it</h2>
+<p class="aside">Tick as you go; the ticks reset when you reload.</p>
+<ol class="checklist">
+  <li><label><input type="checkbox"> <span>Clear a space of at least 16 × 9 tiles where you return most often.</span></label></li>
+  <li><label><input type="checkbox"> <span>Place 16 chests in two rows of 8, one walkway tile between the rows.</span></label></li>
+  <li><label><input type="checkbox"> <span>Paint each column one colour. Craft 8 Signs and label each column.</span></label></li>
+  <li><label><input type="checkbox"> <span><strong>Seed:</strong> put one item of each kind you own into its column's top chest.</span></label></li>
+  <li><label><input type="checkbox"> <span><strong>Sweep:</strong> empty one old chest into your inventory, then open each hub chest and press deposit-matching. Repeat for every old chest.</span></label></li>
+  <li><label><input type="checkbox"> <span>Anything left in your inventory goes to column 8. Pick up the empty old chests.</span></label></li>
+  <li><label><input type="checkbox"> <span>Move every crafting station into the ring, none more than 7 tiles from a chest.</span></label></li>
+  <li><label><input type="checkbox"> <span><strong>Test:</strong> empty your inventory, then craft something at every station. Any station that can't see its materials is too far away.</span></label></li>
+</ol>
+
+<h2>Check yourself</h2>
+<div class="quiz">
+  <div class="q"><p>1. A workbench is 9 tiles straight east of a chest. Can it craft with that chest's contents?</p>
+    <button data-correct>Yes, it is inside range</button><button>No, it is outside range</button>
+    <div class="why">The wiki gives 10 spaces, and a straight line of 9 is inside it.</div></div>
+  <div class="q"><p>2. Another station sits 8 tiles east and 8 tiles north of its nearest chest. Can it craft from it?</p>
+    <button>Yes, it is inside range</button><button data-correct>No, it is outside range</button>
+    <div class="why">That diagonal is about 11 tiles, and players report diagonal reach near 7. That's why the rule is "within 7 in any direction".</div></div>
+  <div class="q"><p>3. You come home with a full bag, and every hub chest is already seeded. Fastest way to store it?</p>
+    <button>Drag every stack across</button><button>Sort your inventory first</button><button data-correct>Press each deposit button</button><button>Drop it all near chests</button>
+    <div class="why">Deposit-matching moves every item the chest already holds in one press, so one press per column clears the bag.</div></div>
+  <div class="q"><p>4. You press deposit-matching on a brand-new, empty chest. What happens?</p>
+    <button>Everything in your bag moves</button><button>Only your stackable items move</button><button>Your hotbar items move inside</button><button data-correct>Nothing moves, chest is empty</button>
+    <div class="why">It only matches what's already inside. An empty chest matches nothing: that's why you seed before you sweep.</div></div>
+  <div class="q"><p>5. What does a basic chest hold?</p>
+    <button>24 slots, 999 per stack</button><button data-correct>18 slots, 9999 per stack</button><button>10 slots, 999 per stack</button><button>18 slots, 99 per stack</button>
+    <div class="why">18 slots of up to 9,999 each. One chest per category is plenty.</div></div>
+  <div class="q"><p>6. What is the main payoff of painting and signing each column?</p>
+    <button>Stations craft faster from it</button><button>Painted chests hold more items</button><button data-correct>Find items without opening chests</button><button>Sorted chests never fill up</button>
+    <div class="why">Colour and signs do nothing mechanically; they save you opening chests to look.</div></div>
+  <p class="score"></p>
+</div>
+
+<h2>Bring back next session</h2>
+<ul>
+  <li>How many chests your base had before, and how many after.</li>
+  <li>Your quiz score, and which station (if any) failed the test in step 8.</li>
+  <li>A screenshot of the hub, if you can. Next lesson builds an automated ore line that delivers into column 1.</li>
+</ul>
+<p>Tomorrow, before you play, try to recall the range rule and the seed-then-sweep order without looking. Then check the <a href="../reference/storage-hub.html">storage hub cheat sheet</a>.</p>
+
+<h2>Read next</h2>
+<p><a href="https://corekeeper.atma.gg/en/Chest">Core Keeper Wiki: Chest</a>: the primary source for everything above. It is marked as incomplete, so if the game behaves differently, trust the game and tell me.</p>
+
+<p class="ask">Stuck, or something in your base doesn't fit these eight categories? Ask your teacher (me) in the chat. Odd station sizes, a base that won't fit 16 × 9, mixed items: all fair questions.</p>
+</main>
+<script src="../assets/tiles.js"></script>
+<script src="../assets/quiz.js"></script>
+</body>
+</html>
