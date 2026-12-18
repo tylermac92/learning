@@ -1,0 +1,48 @@
+/* Shared look for every lesson and reference page. */
+:root { --ink:#1d1b18; --muted:#6b645a; --paper:#fbf8f1; --rule:#ddd5c6; --accent:#a4521c; --ok:#2f6b3a; --bad:#9b2c2c; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; }
+main { max-width:680px; margin:0 auto; padding:3rem 1.25rem 5rem; }
+h1 { font-weight:400; font-size:2.1rem; line-height:1.2; margin:0 0 .25rem; }
+h2 { font-weight:400; font-style:italic; font-size:1.4rem; margin:2.5rem 0 .5rem; border-top:1px solid var(--rule); padding-top:1.25rem; }
+h3 { font-size:1rem; margin:1.5rem 0 .25rem; }
+.subtitle { color:var(--muted); font-style:italic; margin:0 0 2rem; }
+a { color:var(--accent); }
+nav.crumbs { font-size:.85rem; color:var(--muted); margin-bottom:2rem; }
+.goal { border-left:3px solid var(--accent); padding:.25rem 0 .25rem 1rem; margin:1.5rem 0; }
+.aside { font-size:.85rem; color:var(--muted); }
+sup.cite a { text-decoration:none; font-size:.75em; }
+table { border-collapse:collapse; width:100%; font-size:.95rem; margin:1rem 0; }
+th, td { text-align:left; padding:.35rem .5rem; border-bottom:1px solid var(--rule); vertical-align:top; }
+th { font-weight:600; font-size:.85rem; color:var(--muted); }
+.swatch { display:inline-block; width:.9em; height:.9em; border:1px solid #0003; vertical-align:-1px; margin-right:.35em; }
+
+/* Build checklist */
+ol.checklist { list-style:none; padding:0; counter-reset:step; }
+ol.checklist li { counter-increment:step; padding:.4rem 0 .4rem 2.4rem; position:relative; border-bottom:1px dotted var(--rule); }
+ol.checklist li::before { content:counter(step); position:absolute; left:0; top:.45rem; width:1.6rem; height:1.6rem; border-radius:50%; background:var(--ink); color:var(--paper); font-size:.8rem; text-align:center; line-height:1.6rem; }
+ol.checklist label { cursor:pointer; }
+ol.checklist input:checked + span { color:var(--muted); text-decoration:line-through; }
+
+/* Tile diagrams (assets/tiles.js) */
+figure.tiles { margin:1.5rem 0; }
+.tilegrid { display:inline-grid; gap:1px; background:var(--rule); border:1px solid var(--rule); }
+.tilegrid span { width:24px; height:24px; display:flex; align-items:center; justify-content:center; font:600 11px/1 ui-monospace,Menlo,monospace; background:#fff; }
+figure.tiles figcaption { font-size:.85rem; color:var(--muted); margin-top:.4rem; }
+.legend { font-size:.85rem; display:flex; flex-wrap:wrap; gap:.25rem 1rem; margin-top:.5rem; }
+.legend i { display:inline-block; width:14px; height:14px; vertical-align:-2px; margin-right:.3em; border:1px solid #0002; }
+
+/* Quiz (assets/quiz.js) */
+.quiz .q { margin:1.5rem 0; }
+.quiz .q p { margin:.25rem 0 .5rem; }
+.quiz button { display:block; width:100%; text-align:left; margin:.3rem 0; padding:.5rem .75rem; font:inherit; font-size:.95rem; background:#fff; border:1px solid var(--rule); border-radius:4px; cursor:pointer; }
+.quiz button:hover:not(:disabled) { border-color:var(--ink); }
+.quiz button:disabled { color:var(--ink); cursor:default; }
+.quiz button.right { border-color:var(--ok); background:#eaf4ec; }
+.quiz button.wrong { border-color:var(--bad); background:#f8e9e9; }
+.quiz .why { display:none; font-size:.9rem; color:var(--muted); margin-top:.4rem; }
+.quiz .q.done .why { display:block; }
+.quiz .score { font-style:italic; }
+
+.ask { background:#f1ebdd; padding:1rem 1.25rem; border-radius:4px; margin-top:2.5rem; }
+@media print { body { background:#fff; font-size:12pt; } .quiz button { border:1px solid #999; } nav.crumbs { display:none; } }
