@@ -13,3 +13,5 @@
 - Johnson PDF from uwo.ca needs pdftotext locally; WebFetch can't read it.
 - Lesson 3 (germ attacks) teaches "counted then vs counted later" with Ningbo (99 vs 106, agree) and Quzhou (21 vs ~9,300, unsourced). China Daily's "15,000 in Changde" and Military Wiki's "7,643" could not be checked (dead links / no source), so they are not used.
 - Still unread: the Intelligence and National Security article doi:10.1080/02684527.2018.1536351 (tandfonline blocks fetching), probably on Allied intelligence about these attacks; useful for lesson 4.
+- Lesson 4 (the deal) rests mainly on the NARA Select Documents guide (downloaded and read with pdftotext) and Polunina. Key nuance taught: "no formal grant of immunity located" (NARA p. 138) vs historians' "secretly granted immunity". The Pacific Affairs review of Guillemin is behind a JavaScript check.
+- Lesson 5 (after) needs: postwar careers (Kitano, Naito and Green Cross; check which founded it, sources disagree), Japanese government position (2003 Koizumi "no records"), 2005 appeal upheld, 2018 names, Harbin museum, Kyoto University degree case, memory in China/Japan.
