@@ -7,3 +7,4 @@
 - corekeeper.atma.gg loads for fetches. Diagrams are labelled "schematic": tile footprints of stations are not verified.
 - Crafting range: wiki says "within 10 spaces"; a Steam player says 10 straight / 7 diagonal. Lessons teach "keep stations within 7 tiles" as the safe rule.
 - Unknown yet: game version they're on, what the base looks like now, how many chests they have.
+- Lessons live in one private artifact (slug dcdcb247-f4f5-4598-b551-09e9b4f2a2b7, https://claude.ai/artifact/UGqMEYrvESDzbbift3mjz6). After each new lesson, add it to index.html and republish with publish_files.
