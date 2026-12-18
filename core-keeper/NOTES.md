@@ -11,6 +11,6 @@
 - Lesson 2 opens with a Lesson 1 recall warm-up (spacing). Keep doing this: each lesson opens with 2 recall questions from earlier lessons.
 - Ore line facts not verified: generator/kiln fuel, robot arm facing direction, kiln ore-to-bar ratio, Automation/Electronics Table recipes. 1.2 patch notes on SteamDB return 403.
 - Lessons live in one private artifact (slug dcdcb247-f4f5-4598-b551-09e9b4f2a2b7, https://claude.ai/artifact/UGqMEYrvESDzbbift3mjz6). After each new lesson, add it to index.html and republish with publish_files.
-- 2026-12-18 (later): user said they are still on Lesson 1, sorting into the 8 columns. Lesson 2 exists but wasn't started. Next session: check the hub is finished before pushing Lesson 2.
+- 2026-12-18: Lessons 1 and 2 both built and working (see learning records 0002, 0003). Quiz scores still not reported.
 - They asked where 23 specific items go. Added a tie-break rule (file by what you'll do with it next), widened Building / Drops & boss items / Gear in Lesson 1 and the cheat sheet. Pets go in Gear.
 - Music sheets (from Fandom text the user pasted): you place them in a Music Sheet Stand, then open the instrument menu near the stand to auto-play the song. Filed in Gear with the Ocarina; a stand by the hub is where they actually live.
