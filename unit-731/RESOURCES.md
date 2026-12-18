@@ -27,3 +27,9 @@
 - Till Bärnighausen, "Data Generated in Japan's Biowarfare Experiments…", in Nie Jing-Bao et al. (eds), *Japan's Wartime Medical Atrocities* (Routledge, 2010). On Yoshimura and the use of the data. Not yet read.
 - Tsuchiya Takashi, chapter in *The Oxford Textbook of Clinical Research Ethics* (2008). On postwar careers. Not yet read.
 - [Wikipedia, "Yoshimura Hisato"](https://en.wikipedia.org/wiki/Yoshimura_Hisato). Orientation.
+
+## Added for lesson 3
+
+- [Hu Shih to the Secretary of State, 7 April 1942](https://history.state.gov/historicaldocuments/frus1942China/d33), *Foreign Relations of the United States*, 1942, China, doc. 33. Primary source: China's report of five germ attacks, with dates and contemporary death counts.
+- Reuters via [Dawn](https://www.dawn.com/news/54660) and [VOA](https://www.voanews.com/a/a-13-a-2002-08-27-22-japanese-67436567/384472.html), 27–28 August 2002: the Tokyo District Court ruling. (Japan Times and CS Monitor block fetching.)
+- CGTN, [2025 feature](https://news.cgtn.com/news/2025-11-30/The-unfinished-fight-against-Japan-s-bacteriological-warfare-1IImGUneVna/share_amp.html) and [2026 opinion](https://news.cgtn.com/news/2026-06-13/Invisible-weapons-lasting-scars-Japan-s-biological-warfare-in-China-1NW8cEcmfsI/p.html). Chinese state media; used only as examples of later, unsourced totals.

@@ -11,3 +11,5 @@
 - Lesson 1 quiz: 6/6 (same session, so fluency, not yet storage). Lesson 2 quizzes lesson 1 again; keep interleaving earlier lessons into each quiz.
 - Lesson 2 claims resting only on Wikipedia (sources not seen): Okawa's pregnant-woman vivisection, Yoshimura's "20 children and a three-day-old infant" paper, the 1940 mustard-gas test, the syphilis/pregnancy testimony (Gold). Marked "as reported" or "citing Gold" in the lesson. Check Gold / Harris if they come up.
 - Johnson PDF from uwo.ca needs pdftotext locally; WebFetch can't read it.
+- Lesson 3 (germ attacks) teaches "counted then vs counted later" with Ningbo (99 vs 106, agree) and Quzhou (21 vs ~9,300, unsourced). China Daily's "15,000 in Changde" and Military Wiki's "7,643" could not be checked (dead links / no source), so they are not used.
+- Still unread: the Intelligence and National Security article doi:10.1080/02684527.2018.1536351 (tandfonline blocks fetching), probably on Allied intelligence about these attacks; useful for lesson 4.
