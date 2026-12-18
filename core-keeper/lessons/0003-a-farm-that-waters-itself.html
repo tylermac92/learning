@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3 · A farm that waters itself</title>
+<meta name="claude:search" content="Lesson on Core Keeper farming and cooking: a sprinkler-watered crop field that needs no power, and the ingredient pairing rule for cooking buff food for boss fights and exploring. Includes a recall warm-up, a tile layout diagram, a build checklist and a quiz with instant feedback.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="../index.html">Core Keeper base course</a> › Lesson 3</nav>
+<h1>A farm that waters itself</h1>
+<p class="subtitle">Turn your small hand-watered farm into a sprinkler field, then learn the one rule that makes cooked food strong. About one play session.</p>
+
+<p class="goal"><strong>Your win today:</strong> a field you only plant and harvest (never water), plus a stack of boss food and a stack of exploring food in column 5.</p>
+
+<h2>Warm-up: from Lessons 1 and 2</h2>
+<p class="aside">From memory first, then click.</p>
+<div class="quiz">
+  <div class="q"><p>a. How far does a generator's full power reach along wire?</p>
+    <button>Seven tiles of wire</button><button>Ten tiles of wire</button><button data-correct>Eighteen tiles of wire</button>
+    <div class="why">18 tiles, then it fades over 5 more. You'll need this again for the powered farm machines later.</div></div>
+  <div class="q"><p>b. You harvest carrocks and plan to cook them later. Which column?</p>
+    <button data-correct>Column 3</button><button>Column 4</button><button>Column 5</button>
+    <div class="why">Column 3 (Plants) holds crops before cooking; 4 is raw food like fish and meat. They only move to column 5 once they're cooked into a dish.</div></div>
+  <p class="score"></p>
+</div>
+
+<h2>Part 1: the field</h2>
+<p>Three facts are enough to plan the field:</p>
+<ol>
+  <li><strong>A sprinkler waters hoed ground within 2 tiles of it, and needs no water source or electricity.</strong> It costs 8 scarlet bars and 8 iron bars at the Automation Table.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Sprinkler">[wiki]</a></sup> Your ore line already makes the scarlet.</li>
+  <li><strong>A watered seed takes 10 minutes to be ready</strong>: 2 to sprout, 4 to grow, 4 to ripen.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Farming">[wiki]</a></sup> That's one harvest every time you pop home.</li>
+  <li><strong>About 1 in 4 plants gives no seed back at first</strong>, and each one you plant has a 3% chance to come up golden.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Farming">[wiki]</a></sup> So never cook your last seeds; keep a stock in column 3.</li>
+</ol>
+
+<pre class="tiles" data-caption="Schematic: two sprinklers, each in the middle of a 5 × 5 patch, giving 48 crop tiles. The walkway row lets you reach every tile. Place the field within a short walk of the hub.">
+.............
+.=====.=====.
+.=====.=====.
+.==X==.==X==.
+.=====.=====.
+.=====.=====.
+.............
+</pre>
+<p class="aside">The wiki says "within 2 tiles" but not whether that includes diagonals. If the corner tiles stay dry in step 5, the reach is a plus shape, not a square: tell me and we'll redraw the field.</p>
+
+<h2>Part 2: the pairing rule</h2>
+<p>A Cooking Pot takes two ingredients and makes one dish in 10 seconds. Robot arms can load it.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Cooking">[wiki]</a></sup> What you eat it for depends on one rule:</p>
+<p class="goal"><strong>Only permanent max-health boosts add up. For every other effect, only the higher value counts.</strong><sup class="cite"><a href="https://corekeeper.atma.gg/en/Cooking">[wiki]</a></sup> So two damage ingredients waste one of them. Pair <em>two different effects</em>.</p>
+<p>Also: an ingredient's effect in a dish is different from what it does when eaten raw, and golden ingredients have higher values. Two golden ingredients add another 15%.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Cooking">[wiki]</a></sup></p>
+
+<h3>Pick one from two different rows</h3>
+<table>
+<tr><th>Effect</th><th>Ingredient (normal quality, in a dish)</th></tr>
+<tr><td>Damage</td><td>Tornis Kingfish: +50.4% damage, 10 min</td></tr>
+<tr><td>Boss defence</td><td>Puffungi: −6% damage taken from bosses, 10 min</td></tr>
+<tr><td>Health</td><td>Heart Berry: +25 max health, 10 min, plus healing</td></tr>
+<tr><td>Speed</td><td>Bomb Pepper: +21% movement speed, 1 min</td></tr>
+<tr><td>Mining</td><td>Orex Truffle: +12% mining speed, +7% mining damage</td></tr>
+</table>
+<p class="aside">Numbers from the <a href="https://corekeeper.atma.gg/en/Cooking">wiki Cooking page</a>. Use what you already grow or catch; the page lists many more.</p>
+<ul>
+  <li><strong>Boss fights:</strong> Damage + Boss defence (e.g. Tornis Kingfish + Puffungi).</li>
+  <li><strong>Exploring:</strong> Health + Mining or Speed (e.g. Heart Berry + Orex Truffle).</li>
+  <li><strong>Never running out:</strong> the sprinkler field. Cook in batches whenever you're home.</li>
+</ul>
+
+<h2>Build it</h2>
+<ol class="checklist">
+  <li><label><input type="checkbox"> <span>Craft 2 Sprinklers at the Automation Table (16 scarlet bars, 16 iron bars in total).</span></label></li>
+  <li><label><input type="checkbox"> <span>Pick a spot near the hub. Hoe two 5 × 5 patches, leaving a walkway around them.</span></label></li>
+  <li><label><input type="checkbox"> <span>Place a sprinkler in the centre tile of each patch.</span></label></li>
+  <li><label><input type="checkbox"> <span>Plant the crops you use most. Some crops only grow on certain ground, e.g. Carrock on stone and Puffungi on mold blocks.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Farming">[wiki]</a></sup></span></label></li>
+  <li><label><input type="checkbox"> <span><strong>Test:</strong> look at the four corner tiles of a patch. Do they get watered like the rest? Note the answer for me.</span></label></li>
+  <li><label><input type="checkbox"> <span>Come back after 10 minutes and harvest. Deposit-matching into column 3; replant from the seeds.</span></label></li>
+  <li><label><input type="checkbox"> <span>Cook one boss dish and one exploring dish using the pairing rule. Store them in column 5.</span></label></li>
+</ol>
+
+<h2>Check yourself</h2>
+<div class="quiz">
+  <div class="q"><p>1. What does a sprinkler need to water your crops?</p>
+    <button>2 tiles each way, needs power</button><button data-correct>2 tiles each way, no power</button><button>4 tiles each way, no power</button><button>1 tile each way, needs water</button>
+    <div class="why">Reach of 2 tiles, and no water source or electricity at all. That's why it's the first farm upgrade.</div></div>
+  <div class="q"><p>2. How long from planting a watered seed to harvest?</p>
+    <button>About one hour in total</button><button>About half an hour total</button><button data-correct>About ten minutes in total</button><button>About one day in total</button>
+    <div class="why">10 minutes: 2 to sprout, 4 to grow, 4 to ripen.</div></div>
+  <div class="q"><p>3. You cook a dish from two damage ingredients. What happens to the damage bonus?</p>
+    <button>Both damage bonuses add up</button><button>The buffs last twice long</button><button data-correct>Only the stronger one counts</button><button>The dish fails to cook</button>
+    <div class="why">Only the higher value is used, so the second ingredient is wasted. Pair different effects.</div></div>
+  <div class="q"><p>4. Which effect does add up when two ingredients have it?</p>
+    <button>Timed movement speed bonuses</button><button data-correct>Permanent max health boosts</button><button>Timed damage dealt bonuses</button><button>Timed mining speed bonuses</button>
+    <div class="why">Permanent max-health boosts are the one effect that adds up. Everything else takes the higher value.</div></div>
+  <div class="q"><p>5. Why keep a stock of seeds instead of cooking every crop?</p>
+    <button>Seeds rot after one day</button><button>Seeds cook into poison food</button><button>Sprinklers need seeds to work</button><button data-correct>Some harvests give no seeds</button>
+    <div class="why">About a quarter of plants give no seed at first, so a field without spare seeds shrinks.</div></div>
+  <div class="q"><p>6. The Robot Farm Arm (plants and harvests by itself) needs what a sprinkler doesn't?</p>
+    <button>Water and scarlet bars</button><button data-correct>Power and octarine bars</button><button>Fuel and copper bars</button><button>Seeds and tin bars</button>
+    <div class="why">It runs on electricity, like your drills, and costs 5 octarine, 20 scarlet and 15 iron bars at the Advanced Automation Table.</div></div>
+  <p class="score"></p>
+</div>
+
+<h2>Coming later: the farm that harvests itself</h2>
+<p>Once you have octarine bars and an Advanced Automation Table, three powered machines (all added in the Void &amp; Voltage update) take over the rest:</p>
+<table>
+<tr><th>Machine</th><th>What it does</th><th>Cost</th></tr>
+<tr><td>Robot Farm Arm</td><td>takes seeds from behind, plants in front; harvests in front, puts crops behind (into a chest)</td><td>5 octarine, 20 scarlet, 15 iron <sup class="cite"><a href="https://corekeeper.atma.gg/en/Robot_Farm_Arm">[wiki]</a></sup></td></tr>
+<tr><td>Seed Extractor</td><td>turns one plant into 2 seeds; golden plants also give 1 gold ore</td><td>5 octarine, 15 scarlet, 10 iron, 2 mechanical parts <sup class="cite"><a href="https://corekeeper.atma.gg/en/Seed_Extractor">[wiki]</a></sup></td></tr>
+<tr><td>Item Collector</td><td>picks up everything in a 5 × 5 square in front, moves it behind</td><td>5 scarlet, 5 octarine <sup class="cite"><a href="https://corekeeper.atma.gg/en/Item_Collector">[wiki]</a></sup></td></tr>
+</table>
+<p>Tell me when you have octarine and we'll design that layout together.</p>
+
+<h2>Bring back next session</h2>
+<ul>
+  <li>Your scores on both quizzes.</li>
+  <li>The corner test from step 5: watered or dry?</li>
+  <li>Which crops you planted, and the two dishes you cooked.</li>
+  <li>Whether you have any octarine bars yet.</li>
+</ul>
+<p>Next lesson: <strong>layout, travel and defence</strong>: tying the hub, the ore line and the farm together.</p>
+<p>Cheat sheet: <a href="../reference/farm-food.html">farm &amp; food</a>.</p>
+
+<h2>Read next</h2>
+<p><a href="https://corekeeper.atma.gg/en/Cooking">Core Keeper Wiki: Cooking</a> has the full table of ingredient effects. Skim it for the crops and fish you already have.</p>
+
+<p class="ask">Not sure which of your crops gives which effect, or what to pair? Tell your teacher (me) in the chat what's in column 3 and column 4, and I'll suggest dishes for your next boss.</p>
+</main>
+<script src="../assets/tiles.js"></script>
+<script src="../assets/quiz.js"></script>
+</body>
+</html>

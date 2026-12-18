@@ -15,6 +15,8 @@ const LEGEND = {
   'A': ['#8f6fb3', 'Robot arm'],
   'G': ['#e0b628', 'Electricity generator'],
   'w': ['#f0d77a', 'Electrical wire'],
+  'X': ['#3f7fbf', 'Sprinkler'],
+  '=': ['#7a9a4a', 'Crop on hoed ground'],
   '>': ['#c9c2b5', 'Conveyor belt (arrow = direction)'],
   '<': ['#c9c2b5', 'Conveyor belt (arrow = direction)'],
   '^': ['#c9c2b5', 'Conveyor belt (arrow = direction)'],
@@ -29,8 +31,8 @@ document.querySelectorAll('pre.tiles').forEach(pre => {
   rows.forEach(r => [...r].forEach(ch => {
     const [bg, label] = LEGEND[ch] || LEGEND['.'];
     const s = document.createElement('span'); s.style.background = bg; s.title = label;
-    if ('PDBA'.includes(ch)) s.style.color = '#fff';
-    if (!'.Ow'.includes(ch)) s.textContent = { '>': '→', '<': '←', '^': '↑', 'v': '↓' }[ch] || ch;
+    if ('PDBAX'.includes(ch)) s.style.color = '#fff';
+    if (!'.Ow='.includes(ch)) s.textContent = { '>': '→', '<': '←', '^': '↑', 'v': '↓' }[ch] || ch;
     used.add(LEGEND[ch] ? ch : '.'); grid.appendChild(s);
   }));
   const legend = document.createElement('div'); legend.className = 'legend';
