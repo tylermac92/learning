@@ -1,0 +1,81 @@
+/* Shared stylesheet for every lesson and reference page. Tufte-inspired. */
+:root {
+  --paper: #fffff8; --ink: #111; --muted: #5a5a5a; --rule: #d8d4c4;
+  --accent: #7a2e22; --good: #2e6b3a; --bad: #9b2c2c; --tint: #f4f1e6;
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0 auto; padding: 3rem 1.5rem 5rem; max-width: 46rem;
+  background: var(--paper); color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  line-height: 1.6;
+}
+h1 { font-weight: 400; font-size: 2.2rem; line-height: 1.15; margin: 0 0 .3rem; }
+h2 { font-weight: 400; font-style: italic; font-size: 1.5rem; margin: 2.6rem 0 .6rem; }
+h3 { font-weight: 400; font-size: 1.15rem; margin: 1.8rem 0 .4rem; }
+.subtitle { font-style: italic; color: var(--muted); font-size: 1.15rem; margin: 0 0 2rem; }
+a { color: var(--accent); text-underline-offset: 2px; }
+nav.crumbs { font-size: .85rem; color: var(--muted); margin-bottom: 2rem; font-variant: small-caps; letter-spacing: .04em; }
+nav.crumbs a { color: var(--muted); }
+small, .note { color: var(--muted); font-size: .88rem; }
+code, kbd { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85em; background: var(--tint); padding: .05em .3em; border-radius: 3px; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+
+/* A box that says "this is the one thing to take away". */
+.win { border-left: 3px solid var(--accent); padding: .6rem 1rem; background: var(--tint); margin: 1.5rem 0; }
+.win strong { font-variant: small-caps; letter-spacing: .05em; }
+
+/* Timeline: an ordered list of stages, marking done / next / ahead. */
+ol.timeline { list-style: none; padding: 0; margin: 1rem 0; border-left: 2px solid var(--rule); }
+ol.timeline li { position: relative; padding: .25rem 0 .55rem 1.4rem; }
+ol.timeline li::before { content: ""; position: absolute; left: -7px; top: .65rem; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--rule); }
+ol.timeline li.done { color: var(--muted); }
+ol.timeline li.done::before { background: var(--rule); }
+ol.timeline li.next::before { background: var(--accent); border-color: var(--accent); }
+ol.timeline li.next { font-weight: 600; }
+ol.timeline .meta { display: block; font-size: .85rem; color: var(--muted); font-weight: 400; }
+
+/* Data tables. */
+table { border-collapse: collapse; width: 100%; font-size: .92rem; margin: 1rem 0; }
+th, td { text-align: left; padding: .35rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 400; font-variant: small-caps; letter-spacing: .05em; color: var(--muted); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.next td { background: var(--tint); font-weight: 600; }
+
+/* Checklist of real-world steps. */
+ul.steps { list-style: none; padding: 0; }
+ul.steps li { padding: .3rem 0 .3rem 2rem; position: relative; }
+ul.steps input { position: absolute; left: 0; top: .55rem; transform: scale(1.2); accent-color: var(--accent); }
+ul.steps li:has(input:checked) { color: var(--muted); text-decoration: line-through; }
+
+/* Quiz component (see quiz.js). */
+.quiz { margin: 1.6rem 0; }
+.quiz .q { margin: 0 0 .5rem; }
+.quiz button { display: block; width: 100%; text-align: left; font: inherit; margin: .3rem 0; padding: .45rem .8rem; background: #fff; border: 1px solid var(--rule); border-radius: 4px; cursor: pointer; }
+.quiz button:disabled { color: var(--ink); cursor: default; }
+.quiz button:hover:not(:disabled) { border-color: var(--accent); }
+.quiz button.right { border-color: var(--good); background: #eaf4ec; }
+.quiz button.wrong { border-color: var(--bad); background: #f8eaea; }
+.quiz .why { font-size: .92rem; margin: .4rem 0 0; padding-left: .8rem; border-left: 2px solid var(--rule); }
+.quiz-score { font-style: italic; color: var(--muted); }
+
+textarea.recall { width: 100%; min-height: 6rem; font: inherit; padding: .6rem; border: 1px solid var(--rule); background: #fff; }
+
+.ask { margin-top: 3rem; padding: 1rem 1.2rem; border: 1px dashed var(--accent); border-radius: 4px; }
+
+@media print {
+  body { background: #fff; padding: 0; max-width: none; font-size: 11pt; }
+  nav.crumbs, .quiz button, .ask, textarea { display: none; }
+  .quiz .why { display: block; }
+  a { color: var(--ink); }
+  tr.next td { background: none; }
+}
+
+/* Content warning before hard passages. */
+.cw { border: 1px solid var(--rule); padding: .6rem 1rem; font-size: .92rem; color: var(--muted); margin: 1.5rem 0; }
+.cw strong { color: var(--ink); font-variant: small-caps; letter-spacing: .05em; }
+/* Big number with what it counts and who counted it. */
+dl.figures { display: grid; grid-template-columns: 7rem 1fr; gap: .5rem 1rem; margin: 1rem 0; }
+dl.figures dt { font-size: 1.6rem; text-align: right; font-variant-numeric: tabular-nums; line-height: 1.2; }
+dl.figures dd { margin: 0; font-size: .95rem; }
