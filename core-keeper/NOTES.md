@@ -13,4 +13,4 @@
 - Lessons live in one private artifact (slug dcdcb247-f4f5-4598-b551-09e9b4f2a2b7, https://claude.ai/artifact/UGqMEYrvESDzbbift3mjz6). After each new lesson, add it to index.html and republish with publish_files.
 - 2026-12-18 (later): user said they are still on Lesson 1, sorting into the 8 columns. Lesson 2 exists but wasn't started. Next session: check the hub is finished before pushing Lesson 2.
 - They asked where 23 specific items go. Added a tie-break rule (file by what you'll do with it next), widened Building / Drops & boss items / Gear in Lesson 1 and the cheat sheet. Pets go in Gear.
-- Music sheets: the wiki page 404s, so what they do is unconfirmed. Filed with the Ocarina in Gear.
+- Music sheets (from Fandom text the user pasted): you place them in a Music Sheet Stand, then open the instrument menu near the stand to auto-play the song. Filed in Gear with the Ocarina; a stand by the hub is where they actually live.
