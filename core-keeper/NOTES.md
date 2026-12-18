@@ -7,4 +7,7 @@
 - corekeeper.atma.gg loads for fetches. Diagrams are labelled "schematic": tile footprints of stations are not verified.
 - Crafting range: wiki says "within 10 spaces"; a Steam player says 10 straight / 7 diagonal. Lessons teach "keep stations within 7 tiles" as the safe rule.
 - Unknown yet: game version they're on, what the base looks like now, how many chests they have.
+- 2026-12-18: asked for Lesson 2 without reporting Lesson 1 results (chest counts, quiz score). Lesson 2 asks again; don't assume Lesson 1 was built.
+- Lesson 2 opens with a Lesson 1 recall warm-up (spacing). Keep doing this: each lesson opens with 2 recall questions from earlier lessons.
+- Ore line facts not verified: generator/kiln fuel, robot arm facing direction, kiln ore-to-bar ratio, Automation/Electronics Table recipes. 1.2 patch notes on SteamDB return 403.
 - Lessons live in one private artifact (slug dcdcb247-f4f5-4598-b551-09e9b4f2a2b7, https://claude.ai/artifact/UGqMEYrvESDzbbift3mjz6). After each new lesson, add it to index.html and republish with publish_files.

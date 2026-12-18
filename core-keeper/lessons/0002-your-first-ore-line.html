@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2 · Your first ore line</title>
+<meta name="claude:search" content="Lesson on building a first automated ore line in Core Keeper: two drills on a scarlet ore boulder, conveyor belts, robot arms, a smelter kiln and a chest, powered by a generator and wire. Includes a recall warm-up, a tile layout diagram, a build checklist and a quiz with instant feedback.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="../index.html">Core Keeper base course</a> › Lesson 2</nav>
+<h1>Your first ore line</h1>
+<p class="subtitle">Two drills on a scarlet boulder that mine and smelt while you're off exploring. About one play session, plus the bars to build it.</p>
+
+<p class="goal"><strong>Your win today:</strong> a chest out in the Wilderness that fills with scarlet bars on its own, which you empty into column 1 of your hub.</p>
+
+<h2>Warm-up: from Lesson 1</h2>
+<p class="aside">Answer from memory before you scroll. Recalling it now is what makes it stick.</p>
+<div class="quiz">
+  <div class="q"><p>a. How far can a crafting station be from a chest, by our safe rule?</p>
+    <button>Ten tiles in any direction</button><button data-correct>Seven tiles in any direction</button><button>Five tiles in any direction</button>
+    <div class="why">The wiki says 10 spaces, but diagonal reach is reported near 7, so we keep everything within 7.</div></div>
+  <div class="q"><p>b. Before sweeping a bag-full into the hub, what has to be true?</p>
+    <button>Each hub chest is sorted</button><button>Each hub chest is painted</button><button data-correct>Each hub chest is seeded</button>
+    <div class="why">Deposit-matching only moves items a chest already holds, so seed first.</div></div>
+  <p class="score"></p>
+</div>
+
+<h2>How an ore line works</h2>
+<p>Every ore line is the same chain. Learn the order once and you can build any size of it:</p>
+<p style="text-align:center"><strong>Boulder → Drill → Belt → Arm → Kiln → Arm → Chest</strong>, with a <strong>Generator</strong> wired to the drills and arms.</p>
+<ol>
+  <li><strong>Ore boulders give a fixed 1,800 ore each, then they're gone.</strong> Scarlet boulders are frequent in Azeos' Wilderness, and the Wilderness is endless, so you can always find another.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Ore_Boulders">[wiki]</a></sup></li>
+  <li><strong>A powered drill grinds whatever is in its head tile, and pushes loose items out of its back like a two-tile conveyor.</strong> It keeps working however far away you are.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Drill">[wiki]</a></sup><sup class="cite"><a href="https://corekeeper.atma.gg/en/Ore_Boulders">[wiki]</a></sup></li>
+  <li><strong>Conveyor belts move items 1 tile per second. On PC, press R to turn a belt.</strong><sup class="cite"><a href="https://corekeeper.atma.gg/en/Conveyor_Belt">[wiki]</a></sup></li>
+  <li><strong>A powered robot arm picks items up from the ground, a chest or a smelter, and puts them into a chest, a smelter or onto the ground.</strong> You can give it a filter by holding the item you want it to move.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Robot_Arm">[wiki]</a></sup></li>
+  <li><strong>Power runs at full strength for 18 tiles of wire from the generator, then fades over 5 more.</strong> Each machine on the line uses up one tile of that reach, the same as a wire tile. Drills and arms work normally at any power level.<sup class="cite"><a href="https://corekeeper.atma.gg/en/Automation">[wiki]</a></sup></li>
+</ol>
+
+<h3>Why two drills, not eight</h3>
+<p>Each extra drill on the same boulder adds less than the one before:<sup class="cite"><a href="https://corekeeper.atma.gg/en/Ore_Boulders">[wiki]</a></sup></p>
+<table>
+<tr><th>Drills</th><th>Ore per hour</th><th>Per drill</th><th>Boulder lasts</th></tr>
+<tr><td>1</td><td>27</td><td>27</td><td>67.5 h</td></tr>
+<tr><td><strong>2</strong></td><td><strong>49</strong></td><td><strong>24.5</strong></td><td><strong>37 h</strong></td></tr>
+<tr><td>4</td><td>82</td><td>20.5</td><td>22 h</td></tr>
+<tr><td>8</td><td>116</td><td>14.5</td><td>15.5 h</td></tr>
+</table>
+<p>Two drills almost double your output for very little waste. Each drill costs 10 iron bars and 10 scarlet bars,<sup class="cite"><a href="https://corekeeper.atma.gg/en/Drill">[wiki]</a></sup> so start with two. Add more once the line pays for itself.</p>
+
+<h2>The layout</h2>
+<pre class="tiles" data-caption="Schematic, not to scale. Drills are two tiles long, with the head against the boulder. The north drill's ore travels round on belts to join the main line. The wire touches both drills and both arms.">
+..>>>v......
+..D..v......
+.wD..v......
+.wBDD>>AFAC.
+.wwwwwwwww..
+......G.....
+</pre>
+
+<h2>Shopping list</h2>
+<table>
+<tr><th>Make</th><th>Station</th><th>Cost each</th></tr>
+<tr><td>2 Drills</td><td>Automation Table</td><td>10 iron bar, 10 scarlet bar</td></tr>
+<tr><td>2 Robot Arms</td><td>Automation Table</td><td>5 iron bar, 5 scarlet bar</td></tr>
+<tr><td>About 10 Conveyor Belts</td><td>Automation Table</td><td>2 tin bar makes 5</td></tr>
+<tr><td>1 Electricity Generator</td><td>Electronics Table</td><td>10 copper bar</td></tr>
+<tr><td>About 15 Electrical Wire</td><td>Electronics Table</td><td>copper bar makes 3</td></tr>
+<tr><td>1 Smelter Kiln</td><td>Iron Workbench</td><td>5 tin bar, 5 iron bar</td></tr>
+<tr><td>1 Chest</td><td>by hand</td><td>5 wood</td></tr>
+</table>
+<p class="aside">Sources: the wiki pages for each item (<a href="https://corekeeper.atma.gg/en/Drill">Drill</a>, <a href="https://corekeeper.atma.gg/en/Robot_Arm">Robot Arm</a>, <a href="https://corekeeper.atma.gg/en/Conveyor_Belt">Conveyor Belt</a>, <a href="https://corekeeper.atma.gg/en/Electricity_Generator">Generator</a>, <a href="https://corekeeper.atma.gg/en/Electrical_Wire">Wire</a>, <a href="https://corekeeper.atma.gg/en/Smelter_Kiln">Smelter Kiln</a>, <a href="https://corekeeper.atma.gg/en/Chest">Chest</a>). Total: about 30 iron bars, 30 scarlet bars, 9 tin bars and 15 copper bars. All of it crafts straight from your hub's columns, thanks to Lesson 1. If you haven't built the Automation or Electronics Table yet, look up its recipe on the <a href="https://corekeeper.atma.gg/en/Crafting">Crafting page</a>.</p>
+
+<h2>Build it</h2>
+<ol class="checklist">
+  <li><label><input type="checkbox"> <span>Craft everything on the shopping list at your hub.</span></label></li>
+  <li><label><input type="checkbox"> <span>Find a scarlet boulder in Azeos' Wilderness and clear about 12 × 6 tiles around it.</span></label></li>
+  <li><label><input type="checkbox"> <span>Place drill 1 with its head against the boulder's east side, and drill 2 against its north side.</span></label></li>
+  <li><label><input type="checkbox"> <span>Lay belts from the back of each drill and join them into one line heading east. Press R to turn the corner belts.</span></label></li>
+  <li><label><input type="checkbox"> <span>At the end of the belt, place an arm, then the kiln, then a second arm, then the chest. Use the placement preview to check each arm carries <em>towards</em> the chest.</span></label></li>
+  <li><label><input type="checkbox"> <span>Hold a scarlet bar and set it as arm 2's filter, so only bars leave the kiln.</span></label></li>
+  <li><label><input type="checkbox"> <span>Place the generator and run wire so it touches both drills and both arms, keeping every machine within 18 tiles of the generator.</span></label></li>
+  <li><label><input type="checkbox"> <span><strong>Test:</strong> wait a few minutes. One drill makes about 27 ore an hour, roughly one every 2 minutes. Watch the first ore go from belt to kiln to chest as bars.</span></label></li>
+  <li><label><input type="checkbox"> <span>Go and play. On your way home, empty the chest and press deposit-matching on hub column 1.</span></label></li>
+</ol>
+<p class="aside">The wiki doesn't list fuel for the generator or the kiln, or say which way a robot arm faces. If the game asks for fuel, or an arm moves items the wrong way, rotate it or tell me what you see. The game is right; the wiki pages are marked incomplete.</p>
+
+<h2>Check yourself</h2>
+<div class="quiz">
+  <div class="q"><p>1. Where does a drill put the ore it mines?</p>
+    <button>Straight into a nearby chest</button><button data-correct>Out the back, like conveyors</button><button>Into your own inventory directly</button><button>Onto the ground beside boulder</button>
+    <div class="why">A drill works like a two-tile belt and pushes loose items out of its back. That's why a belt starts right behind it.</div></div>
+  <div class="q"><p>2. How far does a generator's full power reach along wire?</p>
+    <button>10 tiles, then fades over 7</button><button>25 tiles, then fades over 3</button><button data-correct>18 tiles, then fades over 5</button><button>7 tiles, then fades over 10</button>
+    <div class="why">18 tiles at full power, fading over 5 more. Each machine on the line also uses up one tile.</div></div>
+  <div class="q"><p>3. You put 8 drills on one boulder instead of 1. Total ore per hour becomes about:</p>
+    <button>216 per hour in total</button><button>54 per hour in total</button><button>27 per hour in total</button><button data-correct>116 per hour in total</button>
+    <div class="why">116 an hour, not 8 × 27 = 216. Each extra drill adds less, so a few drills on several boulders beats many drills on one.</div></div>
+  <div class="q"><p>4. You want the second arm to move only bars into the chest. What do you do?</p>
+    <button data-correct>Set its filter to bars</button><button>Rotate it toward the chest</button><button>Add one more generator nearby</button><button>Unplug the wire, then replug</button>
+    <div class="why">Hold a scarlet bar and set it as the arm's filter. Then it ignores everything else.</div></div>
+  <div class="q"><p>5. How much ore does one boulder give before it's gone?</p>
+    <button>180 ore, then it's gone</button><button data-correct>1,800 ore, then it's gone</button><button>18,000 ore, then it's gone</button><button>Infinite, it never runs out</button>
+    <div class="why">1,800 ore, whatever the number of drills. With two drills that's about 37 hours, then you move the line to a new boulder.</div></div>
+  <div class="q"><p>6. You're home with 60 scarlet bars from the outpost chest. Fastest way to store them?</p>
+    <button>Drag each bar stack across</button><button>Sort the hub chest first</button><button>Drop them on the floor</button><button data-correct>Press deposit-matching on column 1</button>
+    <div class="why">Column 1 is already seeded with ores and bars, so one press moves them all. Lesson 1 sets up everything after it.</div></div>
+  <p class="score"></p>
+</div>
+
+<h2>Bring back next session</h2>
+<ul>
+  <li>Your scores on both quizzes, and your Lesson 1 results (chests before and after) if you haven't sent them.</li>
+  <li>How many bars the chest held after your first play session away.</li>
+  <li>Anything that behaved differently from this page: fuel, arm direction, belt corners.</li>
+</ul>
+<p>Next lesson: <strong>farm and food</strong>, the same idea of "machines feed a chest", applied to crops and cooking.</p>
+<p>Keep the <a href="../reference/ore-line.html">ore line cheat sheet</a> open when you build your second line.</p>
+
+<h2>Read next</h2>
+<p><a href="https://corekeeper.atma.gg/en/Automation">Core Keeper Wiki: Automation</a> explains how power and machines work, and shows an 8-drill setup that smelts scarlet ore into bars.</p>
+
+<p class="ask">If something doesn't work (an arm that won't pick up, a drill that sits idle, a belt going the wrong way), describe it or send a screenshot to your teacher (me) in the chat. Fixing a broken line is one of the best ways to learn how it works.</p>
+</main>
+<script src="../assets/tiles.js"></script>
+<script src="../assets/quiz.js"></script>
+</body>
+</html>

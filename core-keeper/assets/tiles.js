@@ -10,6 +10,15 @@ const LEGEND = {
   'S': ['#e6dcc8', 'Sign'],
   'P': ['#3b3b3b', 'You stand here'],
   'O': ['#f3eedf', 'Out of crafting range'],
+  'B': ['#b8323a', 'Ore boulder'],
+  'D': ['#5d6b7a', 'Drill'],
+  'A': ['#8f6fb3', 'Robot arm'],
+  'G': ['#e0b628', 'Electricity generator'],
+  'w': ['#f0d77a', 'Electrical wire'],
+  '>': ['#c9c2b5', 'Conveyor belt (arrow = direction)'],
+  '<': ['#c9c2b5', 'Conveyor belt (arrow = direction)'],
+  '^': ['#c9c2b5', 'Conveyor belt (arrow = direction)'],
+  'v': ['#c9c2b5', 'Conveyor belt (arrow = direction)'],
 };
 document.querySelectorAll('pre.tiles').forEach(pre => {
   const rows = pre.textContent.trim().split('\n').map(r => r.trim());
@@ -20,12 +29,13 @@ document.querySelectorAll('pre.tiles').forEach(pre => {
   rows.forEach(r => [...r].forEach(ch => {
     const [bg, label] = LEGEND[ch] || LEGEND['.'];
     const s = document.createElement('span'); s.style.background = bg; s.title = label;
-    if (ch === 'P') s.style.color = '#fff';
-    if (!'.O'.includes(ch)) s.textContent = ch;
+    if ('PDBA'.includes(ch)) s.style.color = '#fff';
+    if (!'.Ow'.includes(ch)) s.textContent = { '>': '→', '<': '←', '^': '↑', 'v': '↓' }[ch] || ch;
     used.add(LEGEND[ch] ? ch : '.'); grid.appendChild(s);
   }));
   const legend = document.createElement('div'); legend.className = 'legend';
-  legend.innerHTML = [...used].map(ch => `<span><i style="background:${LEGEND[ch][0]}"></i>${ch === '.' ? '' : ch + ' '}${LEGEND[ch][1]}</span>`).join('');
+  const seen = new Set();
+  legend.innerHTML = [...used].filter(ch => !seen.has(LEGEND[ch][1]) && seen.add(LEGEND[ch][1])).map(ch => `<span><i style="background:${LEGEND[ch][0]}"></i>${ch === '.' ? '' : ch + ' '}${LEGEND[ch][1]}</span>`).join('');
   fig.append(grid, legend);
   if (pre.dataset.caption) { const c = document.createElement('figcaption'); c.textContent = pre.dataset.caption; fig.append(c); }
   pre.replaceWith(fig);
